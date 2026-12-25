@@ -12,7 +12,7 @@ Contains:
 
 ---
 
-<img width="599" height="470" alt="image" src="https://github.com/user-attachments/assets/634303ee-7318-4d47-8620-9bdf05ac6214" />
+<img width="598" height="350" alt="image" src="https://github.com/user-attachments/assets/ea9ccd9d-1aaf-4190-b5b6-985d7502b65a" />
 
 ## Getting Started
 
