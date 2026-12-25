@@ -12,7 +12,7 @@ Contains:
 
 ---
 
-<img width="1196" height="708" alt="Schermafbeelding 2026-08-29 174312" src="https://github.com/user-attachments/assets/554d4040-3454-4f8c-8d8a-d2b7b742edb2" />
+<img width="599" height="470" alt="image" src="https://github.com/user-attachments/assets/634303ee-7318-4d47-8620-9bdf05ac6214" />
 
 ## Getting Started
 
